@@ -28,8 +28,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "InsiderMobile",
-            url: "https://mobilesdk.useinsider.com/iOS/16.6.1/InsiderMobileIOSFramework.zip",
-            checksum: "ec1eb1a44e6d99dcd54eb60f45b7a4c9930d897a314a41fb5d077b6698ae20e7"
+            url: "https://mobilesdk.useinsider.com/iOS/16.6.2/InsiderMobileIOSFramework.zip",
+            checksum: "b2b23b87042518da3b95eeec959e2b9df43fcc04b6ec7c531b504548b6021bae"
         ),
         .binaryTarget(  
             name: "InsiderGeofence",
