@@ -38,8 +38,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "InsiderMobileAdvancedNotification",
-            url: "https://mobilesdk.useinsider.com/iOSNotification/2.4.1/InsiderMobileAdvancedNotification.zip",
-            checksum: "8db740e809e08ecd89ce4871fdbdd1b805cb53dcb561e74b6e178e33d1bc5409"
+            url: "https://mobilesdk.useinsider.com/iOSNotification/2.4.2/InsiderMobileAdvancedNotification.zip",
+            checksum: "9f0e2918f2eaebb6267081ec92d4b56473c89af0d93e84f6c4225da1caea50d2"
         ),
         .target(
             name: "InsiderNotificationContent",
